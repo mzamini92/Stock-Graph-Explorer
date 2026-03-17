@@ -1,0 +1,9 @@
+# datasets
+*.csv
+*.graphml
+
+# python
+__pycache__/
+*.pyc
+.av_cache/
+prod_hybrid_stock_ranker/
